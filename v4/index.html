@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shanhe — Contemporary Eastern Mindfulness Jewelry</title>
+  <meta name="description" content="Adult mindfulness jewelry. Natural gemstones, a 60-second Five Elements balance profile, and U.S. dispatch.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%231A1918' width='16' height='16'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="announce">
+    <div class="announce-inner">
+      <p class="a-left">Free U.S. Shipping $50+</p>
+      <p class="a-mid">Ships from USA in 1 Business Day</p>
+      <p class="a-right">30-Day U.S. Returns</p>
+    </div>
+  </div>
+  <header class="nav">
+    <div class="nav-inner">
+      <button class="menu-btn" type="button" data-action="menu" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+      <a class="nav-brand" href="#home" data-action="nav" data-view="home">Shanhe</a>
+      <nav class="desk-links" aria-label="Primary">
+        <a href="#quiz" data-action="nav" data-view="home" data-scroll="quiz">60s Profile</a>
+        <a href="#shop" data-action="nav" data-view="home" data-scroll="shop" data-focus="element-rail">By Element</a>
+        <a href="#shop" data-action="nav" data-view="home" data-scroll="shop" data-filter="all">Shop by Intention</a>
+        <a href="#keepsakes" data-action="nav" data-view="home" data-scroll="keepsakes">Keepsakes &amp; Sets</a>
+        <a href="#heritage" data-action="nav" data-view="heritage">Our Heritage</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn tool-search" type="button" data-action="soon" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="11" cy="11" r="6"></circle><path d="M16 16l5 5"></path></svg>
+        </button>
+        <button class="icon-btn tool-account" type="button" data-action="soon" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="8" r="3"></circle><path d="M5 19c1.5-3 3.8-4.5 7-4.5S17.5 16 19 19"></path></svg>
+        </button>
+        <button class="bag-btn" type="button" data-action="open-cart" aria-label="Open bag">Bag (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  <nav id="nav-panel" aria-label="Mobile navigation">
+    <a href="#quiz" data-action="nav" data-view="home" data-scroll="quiz">60s Profile</a>
+    <a href="#shop" data-action="nav" data-view="home" data-scroll="shop" data-focus="element-rail">By Element</a>
+    <a href="#shop" data-action="nav" data-view="home" data-scroll="shop" data-filter="all">Shop by Intention</a>
+    <a href="#keepsakes" data-action="nav" data-view="home" data-scroll="keepsakes">Keepsakes &amp; Sets</a>
+    <a href="#heritage" data-action="nav" data-view="heritage">Our Heritage</a>
+  </nav>
+  </header>
+  <p id="soon-note" class="soon" role="status"></p>
+
+  <main>
+  <div data-view-panel="home" class="on">
+    <section class="hero">
+      <div class="inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="wordmark" tabindex="-1">SHANHE</h1>
+            <p class="eyebrow">Five Elements Mindfulness · Zero-Signup Profile</p>
+            <h2>One Life Rhythm, One Curated Stone.</h2>
+            <p class="lede">Take our free 60-second Five Elements check to map your 6-dimension balance radar and uncover the tactile bracelet pair crafted for your season.</p>
+            <div class="cta-row">
+              <a class="btn primary" href="#quiz" data-action="nav" data-view="home" data-scroll="quiz">Free 60s Element Profile →</a>
+              <a class="btn line" href="#shop" data-action="nav" data-view="home" data-scroll="shop" data-filter="all">Shop by Intention</a>
+            </div>
+            <p class="micro">No email required · Instant 6-dimension balance radar · Ships from USA in 1 business day</p>
+          </div>
+          <div class="hero-photo">
+            <img src="./assets/hero-wrist-lifestyle.jpg" alt="Linen sleeve and citrine and red agate bracelets resting on pale stone" width="1200" height="896">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Intentions">
+      <div class="band-grid">
+        <div class="flip-stage" data-face="front" data-front-label="Wealth and Abundance. Explore this edit." data-back-label="The Golden Vault, $49. View the piece.">
+          <div class="flip-face flip-front" aria-hidden="true">
+            <img src="./assets/cat-wealth.jpg" alt="" width="96" height="96">
+            <span><strong>Wealth &amp; Abundance</strong><em>Explore →</em></span>
+          </div>
+          <div class="flip-face flip-back" aria-hidden="true">
+            <img src="./assets/prod-citrine-pixiu.jpg" alt="" width="96" height="96">
+            <span><strong>The Golden Vault · $49</strong><em>Natural Citrine · Metal</em><em>View Piece →</em></span>
+          </div>
+          <button class="band-hit" type="button" data-action="band" data-filter="Wealth" data-sku="golden-vault" aria-label="Wealth and Abundance. Explore this edit."></button>
+        </div>
+        <div class="flip-stage" data-face="front" data-front-label="Protection and Grounding. Explore this edit." data-back-label="Deep Current Obsidian, $46. View the piece.">
+          <div class="flip-face flip-front" aria-hidden="true">
+            <img src="./assets/cat-protection.jpg" alt="" width="96" height="96">
+            <span><strong>Protection &amp; Grounding</strong><em>Explore →</em></span>
+          </div>
+          <div class="flip-face flip-back" aria-hidden="true">
+            <img src="./assets/prod-obsidian-shield.jpg" alt="" width="96" height="96">
+            <span><strong>Deep Current Obsidian · $46</strong><em>Obsidian &amp; Tiger's Eye</em><em>View Piece →</em></span>
+          </div>
+          <button class="band-hit" type="button" data-action="band" data-filter="Protection" data-sku="deep-current" aria-label="Protection and Grounding. Explore this edit."></button>
+        </div>
+        <div class="flip-stage" data-face="front" data-front-label="Love and Harmony. Explore this edit." data-back-label="Open Heart Rose Quartz, $46. View the piece.">
+          <div class="flip-face flip-front" aria-hidden="true">
+            <img src="./assets/cat-love.jpg" alt="" width="96" height="96">
+            <span><strong>Love &amp; Harmony</strong><em>Explore →</em></span>
+          </div>
+          <div class="flip-face flip-back" aria-hidden="true">
+            <img src="./assets/prod-rose-moonstone.jpg" alt="" width="96" height="96">
+            <span><strong>Open Heart Rose Quartz · $46</strong><em>Rose Quartz &amp; Moonstone</em><em>View Piece →</em></span>
+          </div>
+          <button class="band-hit" type="button" data-action="band" data-filter="Love" data-sku="rose-quartz" aria-label="Love and Harmony. Explore this edit."></button>
+        </div>
+        <div class="flip-stage" data-face="front" data-front-label="Calm and Vitality. Explore this edit." data-back-label="Still Water Amethyst, $46. View the piece.">
+          <div class="flip-face flip-front" aria-hidden="true">
+            <img src="./assets/cat-calm.jpg" alt="" width="96" height="96">
+            <span><strong>Calm &amp; Vitality</strong><em>Explore →</em></span>
+          </div>
+          <div class="flip-face flip-back" aria-hidden="true">
+            <img src="./assets/prod-amethyst-calm.jpg" alt="" width="96" height="96">
+            <span><strong>Still Water Amethyst · $46</strong><em>Amethyst &amp; Labradorite</em><em>View Piece →</em></span>
+          </div>
+          <button class="band-hit" type="button" data-action="band" data-filter="Calm &amp; Clarity" data-sku="still-water" aria-label="Calm and Vitality. Explore this edit."></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner quiz" id="quiz">
+      <div class="quiz-card">
+        <div class="quiz-preview">
+          <div class="sample-radar" id="sample-radar"></div>
+          <p class="scope-line">This is a cultural balance profile for adult jewelry. It is not advice, and this preview takes no payment.</p>
+        </div>
+        <div class="quiz-main">
+          <div class="quiz-lead">
+            <p class="eyebrow">Free 60s Balance Diagnostic</p>
+            <h2>See Where Your Five Elements Sit Before You Choose.</h2>
+            <ol id="quiz-steps">
+              <li class="now" aria-current="step">Birth month and year</li>
+              <li>A life dimension for this season</li>
+              <li>A material and finish</li>
+            </ol>
+            <div class="quiz-progress" aria-hidden="true"><span id="quiz-bar"></span></div>
+          </div>
+          <form id="quiz-form">
+            <div class="step on" data-step="1">
+              <div class="step-row">
+                <label class="field" for="birth-month">Month
+                  <select id="birth-month" name="month">
+                    <option value="">Month</option>
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6">June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                  </select>
+                </label>
+                <label class="field" for="birth-year">Year
+                  <select id="birth-year" name="year"></select>
+                </label>
+              </div>
+              <label class="field" for="birth-day">Day (Optional)
+                <select id="birth-day" name="day"></select>
+              </label>
+              <p class="fine">Years run 1940–2012 for Adult Jewelry (Ages 14+). Leave the day blank if you want the faster check.</p>
+              <div class="step-actions"><button class="btn primary" type="button" data-action="quiz-next">Continue</button></div>
+            </div>
+            <fieldset class="step" data-step="2">
+              <legend>This season, which dimension matters most?</legend>
+              <label class="choice"><input type="radio" name="focus" value="love-harmony"> Love &amp; Partnership</label>
+              <label class="choice"><input type="radio" name="focus" value="career"> Career &amp; Momentum</label>
+              <label class="choice"><input type="radio" name="focus" value="abundance"> Abundance Mindset</label>
+              <label class="choice"><input type="radio" name="focus" value="focus-learning"> Focus &amp; Learning</label>
+              <label class="choice"><input type="radio" name="focus" value="calm-grounding"> Calm &amp; Vitality</label>
+              <label class="choice"><input type="radio" name="focus" value="personality"> Personality &amp; Steadiness</label>
+              <div class="step-actions">
+                <button class="btn line" type="button" data-action="quiz-back">Back</button>
+                <button class="btn primary" type="button" data-action="quiz-next">Continue</button>
+              </div>
+            </fieldset>
+            <fieldset class="step" data-step="3">
+              <legend>Choose a material and finish</legend>
+              <label class="choice"><input type="radio" name="style" value="crystal"> Natural Crystal</label>
+              <label class="choice"><input type="radio" name="style" value="metal"> Brushed Metal</label>
+              <label class="choice"><input type="radio" name="style" value="jade"> Green Stone</label>
+              <label class="choice"><input type="radio" name="style" value="earth"> Earth Tone</label>
+              <div class="step-actions">
+                <button class="btn line" type="button" data-action="quiz-back">Back</button>
+                <button class="btn primary" type="submit">Reveal My 6-Dimension Radar →</button>
+              </div>
+            </fieldset>
+            <p class="hint" id="quiz-hint" role="status"></p>
+          </form>
+          <div id="quiz-result" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="philosophy" id="elements">
+      <div class="inner philosophy-grid">
+        <div class="cycle-frame">
+          <div class="corner-row">
+            <span>Wu Xing · Cycle</span>
+            <span id="mark-active">Wood Active</span>
+          </div>
+          <div class="cycle" id="cycle">
+            <svg id="cycle-svg" viewBox="0 0 100 100" aria-hidden="true"></svg>
+            <button class="node" type="button" data-action="element" data-el="wood" style="left:50%;top:14%">Wood</button>
+            <button class="node" type="button" data-action="element" data-el="fire" style="left:84.2%;top:38.9%">Fire</button>
+            <button class="node" type="button" data-action="element" data-el="earth" style="left:71.2%;top:79.1%">Earth</button>
+            <button class="node" type="button" data-action="element" data-el="metal" style="left:28.8%;top:79.1%">Metal</button>
+            <button class="node" type="button" data-action="element" data-el="water" style="left:15.8%;top:38.9%">Water</button>
+          </div>
+          <div class="corner-row">
+            <span id="mark-nourish">Nourish → Fire</span>
+            <span id="mark-balance">Balance · Earth</span>
+          </div>
+          <p class="cycle-key"><span class="key-solid">Solid Ring · Nourishing Cycle</span><span>Dashed Star · Balancing Cycle</span></p>
+        </div>
+        <div class="copy">
+          <p class="eyebrow">The Five Elements Philosophy · Left-to-Right Guide</p>
+          <h2>Harmony Through Wood, Fire, Earth, Metal &amp; Water.</h2>
+          <p>The outer ring is the nourishing cycle: each element feeds the next. The inner star is a counterweight, not a threat.</p>
+          <p>Select a node to read that element, then see the stone that carries it on the wrist.</p>
+          <div id="cycle-copy" class="element-card" aria-live="polite"></div>
+          <a class="btn amber" href="#quiz" data-action="nav" data-view="home" data-scroll="quiz">Find Your Missing Element →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner trust" aria-label="Care notes">
+      <article>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#181716" stroke-width="1.25" aria-hidden="true"><path d="M3 7h11v8H3z"></path><path d="M14 10h4l3 3v2h-7"></path><circle cx="7" cy="17.5" r="1.4"></circle><circle cx="17" cy="17.5" r="1.4"></circle></svg>
+        <div><strong>U.S. Dispatch</strong><span>Ships in 1 business day (2–5d)</span></div>
+      </article>
+      <article>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#181716" stroke-width="1.25" aria-hidden="true"><path d="M4 8h10v8H4z"></path><path d="M14 12h5"></path><path d="M17 9l3 3-3 3"></path></svg>
+        <div><strong>30-Day Returns</strong><span>Hassle-free U.S. warehouse returns</span></div>
+      </article>
+      <article>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#181716" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v3M12 18v3M3 12h3M18 12h3"></path></svg>
+        <div><strong>Adult Jewelry (14+)</strong><span>Natural gemstones and traditional knotting</span></div>
+      </article>
+      <article>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#181716" stroke-width="1.25" aria-hidden="true"><rect x="5" y="4" width="14" height="16"></rect><path d="M8 9h8M8 13h6"></path></svg>
+        <div><strong>Mindful Craft</strong><span>Self-activation ritual card included</span></div>
+      </article>
+    </section>
+
+    <section class="inner shop" id="shop">
+      <div class="shop-head">
+        <div><h2 id="shop-title" tabindex="-1">Curated Pieces</h2><p id="shop-count" class="fine" role="status"></p></div>
+        <div id="shop-chips" class="chips"></div>
+      </div>
+      <div class="element-rail" id="element-rail" tabindex="-1" aria-label="Explore by element"></div>
+      <p id="element-tip" class="element-tip" hidden></p>
+      <p id="match-note" class="match-note" hidden></p>
+      <p class="age-line">Adult Jewelry (Ages 14+)</p>
+      <div id="shop-grid" class="grid"></div>
+    </section>
+
+    <section class="inner keepsakes" id="keepsakes">
+      <p class="eyebrow">Mindful Keepsakes</p>
+      <h2 tabindex="-1">Mindful Keepsakes &amp; Ritual Objects</h2>
+      <p class="fine">Thoughtful add-ons and gifts. The $0 white crystal chip pouch still arrives on its own when a bag reaches $75.</p>
+      <div id="keep-grid" class="keep-grid"></div>
+    </section>
+  </div>
+
+  <div data-view-panel="heritage">
+    <article class="inner page">
+      <p class="eyebrow">Our heritage</p>
+      <h1 tabindex="-1">Small rituals, carried close.</h1>
+      <p>Shanhe is the working name for a collection inspired by Five Elements philosophy and traditional Eastern knotting.</p>
+      <p>In the collection, green aventurine evokes growth and red agate evokes warmth. A knot, a stone, or the weight of a bracelet can become a simple reminder of an intention you choose for yourself.</p>
+      <p>Adult Jewelry (Ages 14+). Not for children 12 and under.</p>
+      <p class="legal">Cultural &amp; Mindfulness Disclaimer: This Five Elements profile is inspired by traditional Eastern philosophy and cultural symbolism for personal reflection, aesthetic enjoyment, and daily mindfulness. It is not intended as medical, psychological, legal, or financial advice, and no specific outcomes are guaranteed.</p>
+    </article>
+  </div>
+
+  <div data-view-panel="care">
+    <article class="inner page">
+      <p class="eyebrow">Care</p>
+      <h1 tabindex="-1">Materials and everyday wear.</h1>
+      <p>Natural stones vary in color and size. Planned materials include 316L stainless steel with a gold-tone coating or 925 sterling silver. Prototype photography illustrates the collection. Adult Jewelry (Ages 14+).</p>
+      <p>A traditional habit is easy to remember: the left wrist receives, the right wrist releases. Read the card in the box and set one intention for the day. Thirty seconds is enough.</p>
+      <h2>What we will not pretend</h2>
+      <p>A bracelet is not advice, not a verdict, and not a substitute for your own choices. The balance profile is a cultural reflection. You can ignore it. This preview does not charge a card or place an order.</p>
+    </article>
+  </div>
+
+  <div data-view-panel="privacy">
+    <article class="inner page">
+      <p class="eyebrow">Privacy</p>
+      <h1 tabindex="-1">Privacy in this preview.</h1>
+      <p>The bag, favorites and any saved profile stay in this browser. Birth details are used to calculate the profile on this device and are not saved by the page.</p>
+      <section id="saved-profile" aria-labelledby="saved-profile-title" hidden>
+        <h2 id="saved-profile-title">Saved profile note</h2>
+        <p id="saved-profile-copy"></p>
+      </section>
+    </article>
+  </div>
+  </main>
+
+  <footer class="footer">
+    <div class="inner">
+      <a href="#heritage" data-action="nav" data-view="heritage">Our heritage</a>
+      <a href="#care" data-action="nav" data-view="care">Care</a>
+      <a href="#privacy" data-action="nav" data-view="privacy">Privacy</a>
+      <p>Adult Jewelry (Ages 14+). Not for children 12 and under.</p>
+      <p class="legal">Cultural &amp; Mindfulness Disclaimer: This Five Elements profile is inspired by traditional Eastern philosophy and cultural symbolism for personal reflection, aesthetic enjoyment, and daily mindfulness. It is not intended as medical, psychological, legal, or financial advice, and no specific outcomes are guaranteed.</p>
+      <p>Static preview · Sample products and shipping terms. No orders or payments.</p>
+    </div>
+  </footer>
+
+  <dialog id="cart" aria-labelledby="cart-title">
+    <div class="drawer-top">
+      <h2 id="cart-title">Your bag</h2>
+      <button class="text-btn" type="button" data-action="close-overlays" autofocus>Close</button>
+    </div>
+    <div class="meter" aria-hidden="true"><span id="meter-fill"></span></div>
+    <div class="meter-labels"><span>Free ship $50</span><span>Pouch $75</span></div>
+    <p id="meter-note" role="status"></p>
+    <div id="cart-lines"></div>
+    <div id="cart-suggest"></div>
+    <div id="cart-totals"></div>
+    <button class="btn primary wide" type="button" data-action="checkout">Preview checkout</button>
+  </dialog>
+  <dialog id="checkout" aria-labelledby="check-title">
+    <div class="drawer-top">
+      <h2 id="check-title">Checkout preview</h2>
+      <button class="text-btn" type="button" data-action="close-overlays" autofocus>Close</button>
+    </div>
+    <p id="check-copy"></p>
+    <p class="fine">No card is charged. Shopify checkout is not connected.</p>
+    <button class="btn line wide" type="button" data-action="back-bag">Back to the bag</button>
+  </dialog>
+  <dialog id="pdp" class="sheet" aria-labelledby="pdp-title"></dialog>
+  <button id="to-top" type="button" hidden aria-label="Back to top">↑</button>
+  <script src="./app.js"></script>
+</body>
+</html>
